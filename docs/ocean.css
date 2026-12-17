@@ -1,0 +1,33 @@
+/* Surface photograph: Silas Baisch, https://unsplash.com/photos/ceITO2rlDgc */
+body.ocean-home{margin:0;padding:0;max-width:none;min-width:0;background:var(--bgColor-default,#fafaf7)}
+.ocean-home #header,.ocean-home #content,.ocean-home #footer{width:min(92%,860px);margin-inline:auto}
+.ocean-home #header{margin-top:0;padding-top:clamp(42px,7vw,80px);align-items:center}
+.ocean-home #footer{margin-top:52px;padding-bottom:36px}
+.ocean-home .SideNav{min-width:0}.ocean-home .blogTitle{display:none}
+.ocean-home .title-left{display:flex;align-items:center;gap:12px}.ocean-home .avatar{display:none}
+.ocean-home .title-left h2{margin:0;font:500 clamp(25px,4vw,36px)/1.25 "Songti SC",SimSun,serif}
+.ocean-home #content .SideNav-item{padding-block:18px}.ocean-home #content{min-height:18vh}
+#ocean-intro{position:relative;height:225vh;height:225svh;background:#032438;isolation:isolate}
+#ocean-intro *{box-sizing:border-box}
+.ocean-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:#fff;background:#092f45;font:16px/1.5 system-ui,"Microsoft YaHei",sans-serif}
+.ocean-photo,.ocean-water,.ocean-art,.ocean-shade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ocean-photo{background:linear-gradient(0deg,#102e44 0%,#60757c 64%,#c8b8a5 100%);overflow:hidden}
+.ocean-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 57%;transform:scale(1.06);will-change:transform}
+.ocean-water{background:radial-gradient(ellipse at 67% -30%,#bbf9e7 0,#2199ab 28%,#086079 49%,#053749 72%,#021c2d 100%);clip-path:inset(100% 0 0 0)}
+.ocean-shade{background:linear-gradient(180deg,rgba(7,22,35,.37),transparent 22%,rgba(5,18,31,.08) 52%,rgba(1,14,26,.57))}
+.ocean-top,.ocean-foot{position:absolute;left:clamp(20px,6vw,96px);right:clamp(20px,6vw,96px);display:flex;align-items:center;justify-content:space-between;gap:16px;color:white}
+.ocean-top{top:clamp(18px,4vh,46px);padding-bottom:14px;border-bottom:1px solid #ffffff59}
+.ocean-top a,.ocean-foot a{color:inherit;text-decoration:none}.ocean-top a:hover,.ocean-foot a:hover{text-decoration:underline;text-underline-offset:5px}
+.ocean-brand{display:flex;align-items:center;gap:10px;font:600 20px/1.3 "Songti SC",SimSun,serif}
+.ocean-mark{width:28px;height:22px;display:inline-block;background:repeating-radial-gradient(ellipse at 50% 110%,transparent 0 3px,#fff 3.5px 4.6px,transparent 5px 7px);clip-path:ellipse(50% 48% at 50% 50%)}
+.ocean-menu{display:flex;gap:clamp(15px,3vw,36px);font-size:15px}
+.ocean-copy{position:absolute;left:7.5%;top:30%;right:7%;pointer-events:none;text-shadow:0 2px 28px #14293a99}
+.ocean-copy h1{font:500 clamp(58px,10vw,150px)/1.17 "Songti SC","Noto Serif CJK SC",SimSun,serif;letter-spacing:.04em;margin:0 0 .18em;color:#fff}
+.ocean-copy p{font-size:clamp(17px,2vw,24px);letter-spacing:.11em;color:white;margin:0}
+.ocean-foot{bottom:clamp(25px,5vh,62px);font-size:15px;align-items:flex-end}
+.ocean-dive{display:inline-flex;gap:11px;align-items:center}.ocean-dive i{display:inline-block;width:14px;height:24px;border:1.3px solid currentColor;border-radius:9px;position:relative}.ocean-dive i:after{content:"";width:2px;height:5px;border-radius:2px;background:currentColor;position:absolute;left:5px;top:5px}
+.ocean-meter{text-align:right;font:500 14px/1.5 ui-monospace,monospace;font-variant-numeric:tabular-nums}.ocean-meter span{font-size:28px;margin-right:3px}
+.ocean-top a:focus-visible,.ocean-foot a:focus-visible{outline:2px solid white;outline-offset:5px}
+@media(max-width:600px){.ocean-copy{top:33%;left:7%}.ocean-copy h1{font-size:clamp(50px,15vw,86px)}.ocean-menu{gap:14px}.ocean-brand{font-size:18px}.ocean-home #header{padding-top:38px}.ocean-top{left:6%;right:6%}}
+@media(prefers-reduced-motion:reduce){#ocean-intro{height:100svh}.ocean-stage{position:relative}.ocean-dive i{display:none}}
+
