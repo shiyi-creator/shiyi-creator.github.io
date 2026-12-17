@@ -3,5 +3,7 @@
   "subTitle": "一本慢慢写的公开笔记。",
   "avatarUrl": "https://github.com/shiyi-creator.png",
   "i18n": "CN",
-  "GMEEK_VERSION": "last"
+  "GMEEK_VERSION": "last",
+  "indexStyle": "<link rel=\"stylesheet\" href=\"/ocean.css\">",
+  "indexScript": "<script src=\"/ocean.js\"></script>"
 }
