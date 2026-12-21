@@ -1,7 +1,7 @@
 body.house-home{max-width:none;margin:0;padding:0;min-width:0;background:var(--bgColor-default,#f9f8f2)}
 .house-home #content,.house-home #header,.house-home #footer{width:min(90%,900px);margin-inline:auto}.house-home #header{margin-top:48px}.house-home .SideNav{min-width:0}.house-home #footer{padding-bottom:30px}
 #house{--ink:#263d38;--line:#c6c7b6;--cream:#fffaf0;--chalk:#4e6258;isolation:isolate;position:relative;width:100%;overflow:hidden;color:var(--ink);font:16px/1.5 system-ui,"Microsoft YaHei",sans-serif;background:radial-gradient(ellipse at 49% 55%,#fff8de,#e4e4d3 72%,#d9ddcf);transition:background .3s}
-#house.night{background:radial-gradient(ellipse at 48% 60%,#748878,#4a6766 66%,#344f52);--ink:#fff9e9;--chalk:#e2ecda;--line:#a4b5a2}
+#house.night{background:radial-gradient(ellipse at 48% 53%,#547675 0%,#345657 49%,#213c43 100%);--ink:#fcf4dd;--chalk:#d8e7de;--line:#78938b}
 #house *{box-sizing:border-box}#house h1,#house h2,#house p{margin:0}#house a{color:inherit;text-decoration:none}#house a:hover{text-decoration:underline}
 .house-head,.house-status,.house-panel{position:relative;z-index:2;width:min(91%,1200px);margin:auto}
 .house-head{display:flex;align-items:center;justify-content:space-between;min-height:66px;border-bottom:1px solid var(--line);gap:16px}
@@ -30,3 +30,29 @@ body.house-home{max-width:none;margin:0;padding:0;min-width:0;background:var(--b
 #house dialog p{margin:10px 0}.house-stamps{font-variant-numeric:tabular-nums;font-weight:600}
 @media(max-width:670px){.house-head{min-height:58px}.house-brand{font-size:18px}.house-intro{top:78px}.house-intro h1{font-size:33px}.house-intro p{font-size:14px}.house-view{height:clamp(405px,63svh,570px)}.house-status{align-items:flex-start;gap:6px}.house-tools{gap:4px}#house .round-btn{min-width:34px;padding:2px 8px}.house-status p{font-size:13px}.house-status>div:first-child{max-width:56%}#house .house-spot{font-size:12px;padding:7px 9px}.house-home #header{margin-top:32px}}
 @media(prefers-reduced-motion:reduce){#house{transition:none}}
+
+/* The title has its own row so labels stay clear at every camera angle. */
+.house-intro{position:relative;top:auto;left:auto;width:min(91%,1200px);margin:0 auto;padding:clamp(14px,2.3vh,26px) 0 0}
+.house-intro h1{font-size:clamp(32px,3.6vw,54px);letter-spacing:.04em;line-height:1.16}
+.house-intro p{margin-top:7px!important;line-height:1.4}
+.house-view{height:clamp(340px,min(59vh,77vw),665px)}
+.house-view:before{content:"";position:absolute;pointer-events:none;left:19%;right:19%;bottom:5%;height:13%;border-radius:50%;background:radial-gradient(ellipse,#303d3630,transparent 70%);filter:blur(9px)}
+.house-view canvas{position:relative}
+#house .house-spot{padding:6px 9px;box-shadow:0 2px 8px #25373022;font-size:13px}
+#house.night .house-spot{background:#284743ed;color:#fff5da;border-color:#a3b1a0}
+#house.night .house-spot:after{background:#284743;border-color:#a3b1a0}
+#house .house-spot.found:before{content:'✓';font:600 11px system-ui;color:#4d7763;margin-right:3px}
+#house.night .house-spot.found:before{color:#cbd69f}
+.house-progress{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#house .house-replay{font-size:13px;background:transparent;border:0;color:var(--ink);padding:3px 0;text-decoration:underline;text-underline-offset:3px}
+.house-status{min-height:70px}.house-status p{line-height:1.55;margin-top:3px!important}
+@media(max-width:670px){.house-head{min-height:53px}.house-intro{padding-top:17px}
+.house-intro h1{font-size:34px}.house-intro p{font-size:14px}.house-view{height:clamp(235px,77vw,475px)}
+.house-status{padding:12px 0 15px;align-items:center}.house-status>div:first-child{max-width:65%}
+.house-progress{gap:7px}#house .house-spot{font-size:12px;padding:5px 8px}.house-nav{gap:14px}}
+
+.house-home #header .avatar,.house-home #header .blogTitle{display:none}
+.house-home #header{align-items:center;margin-top:clamp(25px,4vw,54px)}
+.house-home #header h2{font:600 clamp(22px,3vw,34px)/1.4 "Songti SC",SimSun,serif;margin:0}
+.house-home #content>.SideNav .SideNav-item{padding-block:15px}
+@media(max-width:670px){.house-home #content>.SideNav{min-width:0}.house-home #content .listTitle{white-space:normal}}
