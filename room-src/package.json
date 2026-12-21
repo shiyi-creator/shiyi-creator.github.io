@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "three": "^0.180.0"
+  },
+  "scripts": {
+    "build": "esbuild studio.js --bundle --minify --target=es2020 --legal-comments=inline --outfile=../static/room.js"
+  }
+}
