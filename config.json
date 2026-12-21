@@ -4,6 +4,6 @@
   "avatarUrl": "https://github.com/shiyi-creator.png",
   "i18n": "CN",
   "GMEEK_VERSION": "last",
-  "indexStyle": "<link rel=\"stylesheet\" href=\"/ocean.css\">",
-  "indexScript": "<script src=\"/ocean.js\"></script>"
+  "indexStyle": "<link rel=\"stylesheet\" href=\"/room.css\">",
+  "indexScript": "<script src=\"/room.js\"></script>"
 }
